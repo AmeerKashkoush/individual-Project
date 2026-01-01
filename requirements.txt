@@ -1,0 +1,8 @@
+fastapi~=0.127.0
+uvicorn
+pandas
+python-dotenv
+pinecone
+requests
+tiktoken
+pydantic~=2.12.5
